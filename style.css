@@ -1,5 +1,4 @@
-:root{color-scheme:light dark;--bg:#f7f6f8;--card:#fff;--ink:#1d1a22;--muted:#5f5a68;--line:#dedae3;--accent:#8a2d5c}
-@media (prefers-color-scheme:dark){:root{--bg:#151318;--card:#1e1b23;--ink:#f1eef4;--muted:#b3adbd;--line:#35303d;--accent:#f0a6c8}}
+:root{color-scheme:light;--bg:#f7f6f8;--card:#fff;--ink:#1d1a22;--muted:#5f5a68;--line:#dedae3;--accent:#8a2d5c}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "Schibsted Grotesk",system-ui,sans-serif;text-align:center}
 main{max-width:1200px;margin:auto;padding:72px 20px 40px}
@@ -26,3 +25,11 @@ small{color:var(--muted)}
 nav{justify-content:flex-start;gap:18px;margin-top:12px}
 .mail{font-size:1.25rem;overflow-wrap:anywhere}
 footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted)}
+
+/* glass */
+html{min-height:100%;background:radial-gradient(circle at center,#fff 0%,#fde3ef 35%,#eddcf6 68%,#d8def6 100%) fixed #eddcf6}
+body{background:transparent}
+.card,button,li{background:rgba(255,255,255,.4);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.85);box-shadow:0 8px 24px rgba(90,40,100,.12),inset 0 1px 0 #fff}
+.card{border-radius:18px}
+button,li{border-radius:999px}
+button[aria-pressed=true]{background:rgba(138,45,92,.88);border-color:rgba(255,255,255,.6);color:#fff}
