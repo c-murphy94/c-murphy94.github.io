@@ -47,7 +47,6 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .filters button{background:transparent;border:1px solid transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:8px 18px;color:var(--muted)}
 .filters button[aria-pressed=true]{background:rgba(255,255,255,.85);border-color:#fff;color:var(--accent);font-weight:700;box-shadow:0 3px 10px rgba(80,40,120,.2)}
 
-/* glass pills, copied from the original site */
 .filters{background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0;gap:10px}
 .filters button,li,nav a,.mail,footer a{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;
   height:42px;padding:0 22px;border-radius:999px;background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
@@ -69,7 +68,9 @@ nav{gap:10px}
 .intro section{margin-top:20px}
 .intro ul{margin-bottom:0}
 
-/* project boxes grow slightly on hover */
-.card{transition:transform .25s ease}
-@media (hover:hover){.card:hover{transform:scale(1.04);z-index:1}}
-@media (prefers-reduced-motion:reduce){.card{transition:none}}
+.card .icon{display:block;width:100%;aspect-ratio:16/10}
+
+/* pills grow slightly on hover */
+.filters button,li,nav a,.mail,footer a{transition:transform .25s ease}
+@media (hover:hover){.filters button:hover,li:hover,nav a:hover,.mail:hover,footer a:hover{transform:scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.filters button,li,nav a,.mail,footer a{transition:none}}
